@@ -20,6 +20,15 @@ A solo-built SaaS, live in production. Track time, set per-project rates, and tu
 
 `React 19` `TypeScript` `Vite` `Tailwind v4` `Supabase` `PostgreSQL` `Deno` `Vercel`
 
+### [Counterfeit Poker](https://www.counterfeitpoker.com) — free multiplayer poker in the browser
+
+Six-player No-Limit Hold'em with friends or bots. No sign-up, no ads, no real money.
+
+- **Real-time:** a WebSocket server with turn clocks and reconnects. Games survive a server restart.
+- **Fair by design:** the server deals every online hand, and players only receive the cards they're allowed to see.
+
+`TypeScript` `React 19` `Node.js` `WebSockets` `SQLite` `Docker` `Railway`
+
 ---
 
 ## Stack
